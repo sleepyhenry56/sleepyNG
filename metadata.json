@@ -1,0 +1,6 @@
+{
+  "name": "sleepyNG",
+  "description": "A modern Android VPN application with Material Design 3 interface, supporting VLESS, VMESS, Trojan, Shadowsocks, SOCKS, HTTP Proxy protocols and subscription management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
